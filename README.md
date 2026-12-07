@@ -4,11 +4,6 @@
 
 ---
 
-## ⭐ Featured case studies
-
-- **[Vendor Risk Assessment](https://github.com/yosieo/vendor-risk-assessment-1)**: Redesigned a third-party risk assessment for a Nordic fintech supervised by Finansinspektionen, so people without IT or legal backgrounds can complete it.
-- **[Security Awareness Training](https://github.com/yosieo/security-awareness-1)**: Replaced a yearly click-through security course at a Nordic fintech with interactive training for every employee, built with stakeholders across the company.
-
 ## 📋 Governance, Risk and Compliance (GRC)
 
 - **[Vendor Risk Assessment](https://github.com/yosieo/vendor-risk-assessment-1)**: Redesigned a third-party risk assessment for a Nordic fintech into a step-by-step wizard non-experts can complete, cutting 94 questions to 38 while still covering 89 requirements across DORA, EBA outsourcing guidelines and GDPR
